@@ -518,7 +518,7 @@ public class ElytraProcess extends BaritoneProcessHelper {
     private static boolean isInBounds(BlockPos pos) {
         var dim = World.getCurrentDimension();
         int maxY = (dim == DimensionRegistry.THE_NETHER.get() && !false /* Baritone.settings().elytraAllowAboveRoof */)
-            ? 127 : Math.min(dim.minY() + 384, dim.buildHeight());
+            ? 127 : Math.min(dim.minY() + 384, dim.buildHeight()) + 4; // allow just above build limit for top-of-world platforms
         return pos.y() >= dim.minY() && pos.y() < maxY;
     }
 
