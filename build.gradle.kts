@@ -1,6 +1,6 @@
 plugins {
     `java-library`
-    id("org.graalvm.buildtools.native") version "1.1.20"
+    id("org.graalvm.buildtools.native") version "1.1.21"
     id("com.gradleup.shadow") version "9.6.1"
     id("io.freefair.lombok") version "9.8.3"
     `maven-publish`
@@ -32,9 +32,9 @@ repositories {
     mavenLocal()
 }
 
-val mcplVersion = "1.21.4.78"
+val mcplVersion = "1.21.4.79"
 dependencies {
-    api("com.github.rfresh2:JDA:6.7.37") {
+    api("com.github.rfresh2:JDA:6.8.38") {
         exclude(group = "club.minnced")
         exclude(group = "net.java.dev.jna")
         exclude(group = "com.google.crypto.tink")
@@ -64,7 +64,7 @@ dependencies {
     api("io.netty:netty-resolver-dns-native-macos") { artifact { classifier = "osx-aarch_64" } }
     api("org.cloudburstmc.math:api:2.0")
     api("org.cloudburstmc.math:immutable:2.0")
-    api("org.redisson:redisson:4.8.0") {
+    api("org.redisson:redisson:4.9.0") {
         exclude(group = "io.netty")
     }
     api("com.github.rfresh2:SimpleEventBus:1.6")
@@ -78,8 +78,8 @@ dependencies {
     api("com.github.rfresh2.fastutil.maps:reference-object-maps")
     api("com.github.rfresh2.fastutil.maps:long-double-maps")
     api("com.github.rfresh2.fastutil.queues:int-queues")
-    api("com.viaversion:viaversion-common:5.13.0")
-    api("com.viaversion:viabackwards-common:5.13.0")
+    api("com.viaversion:viaversion-common:5.13.2")
+    api("com.viaversion:viabackwards-common:5.13.2")
     api("com.viaversion:viarewind-common:4.2.1")
     api("org.jline:jline:4.7.1")
     api("ar.com.hjg:pngj:2.1.0")
@@ -93,7 +93,7 @@ dependencies {
     api("com.mojang:brigadier:1.3.11")
     api("net.kyori:adventure-text-logger-slf4j")
     api("dev.omega24:upnp4j:1.0")
-    api(platform("tools.jackson:jackson-bom:3.3.0"))
+    api(platform("tools.jackson:jackson-bom:3.3.1"))
     api("tools.jackson.core:jackson-databind")
     api("tools.jackson.dataformat:jackson-dataformat-smile")
 
